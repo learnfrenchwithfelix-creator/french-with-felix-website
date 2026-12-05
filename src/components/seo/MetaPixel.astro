@@ -1,0 +1,32 @@
+---
+// Meta Pixel (ads on Instagram/Facebook). Production builds only, so `astro dev` visits aren't counted.
+// Events: PageView on every page; Lead when a Kajabi sign-up form (newsletter, sample pack) is submitted;
+// custom StartClick when a visitor follows a link to /start/ or to the Kajabi platform.
+import { metaPixelId, platformUrl } from '../../config/site';
+
+const platformHost = new URL(platformUrl).host;
+---
+
+{import.meta.env.PROD && metaPixelId && (
+    <script is:inline define:vars={{ metaPixelId, platformHost }}>
+      !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+      n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+      n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+      t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+      document,'script','https://connect.facebook.net/en_US/fbevents.js');
+      fbq('init', metaPixelId);
+      fbq('track', 'PageView');
+
+      document.addEventListener('submit', (e) => {
+        if (e.target instanceof HTMLFormElement && e.target.matches('[data-newsletter-form]')) fbq('track', 'Lead');
+      }, true);
+      document.addEventListener('click', (e) => {
+        const a = e.target instanceof Element && e.target.closest('a[href]');
+        if (!a) return;
+        const url = new URL(a.href, location.href);
+        if (url.pathname.replace(/\/?$/, '/') === '/start/' && url.host === location.host || url.host === platformHost) {
+          fbq('trackCustom', 'StartClick', { link_text: (a.textContent || '').trim().slice(0, 60), page: location.pathname });
+        }
+      }, true);
+    </script>
+)}
