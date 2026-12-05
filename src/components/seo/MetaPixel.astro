@@ -17,8 +17,14 @@ const platformHost = new URL(platformUrl).host;
       fbq('init', metaPixelId);
       fbq('track', 'PageView');
 
+      // The form posts straight to Kajabi, and leaving the page right away can cancel the pixel request:
+      // hold the submission a moment so the Lead goes out first, then submit for real.
       document.addEventListener('submit', (e) => {
-        if (e.target instanceof HTMLFormElement && e.target.matches('[data-newsletter-form]')) fbq('track', 'Lead');
+        const form = e.target;
+        if (!(form instanceof HTMLFormElement) || !form.matches('[data-newsletter-form]')) return;
+        e.preventDefault();
+        fbq('track', 'Lead');
+        setTimeout(() => form.submit(), 400);
       }, true);
       document.addEventListener('click', (e) => {
         const a = e.target instanceof Element && e.target.closest('a[href]');
