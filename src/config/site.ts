@@ -30,6 +30,13 @@ export const samplePackFormAction = `${platformUrl}/forms/2149766789/form_submis
 export const cloudflareAnalyticsToken = '8d82fe89686e46bf82e83be4905c7dca';
 
 /**
+ * Meta (Facebook/Instagram) Pixel ID, for the Meta ad campaigns (public: it ends up in every page).
+ * MetaPixel.astro loads it in production builds only; an empty string removes it.
+ * Unlike Cloudflare Web Analytics, it sets cookies (_fbp).
+ */
+export const metaPixelId = '1889583595798070';
+
+/**
  * Where /start redirects: every "Start learning" / "Join the community" button on the site links to /start.
  * TODO: replace with the Kajabi page that combines sign-in and sign-up (checkout, no free trial)
  * once it exists. Change it here only.
