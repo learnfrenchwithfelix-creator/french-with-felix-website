@@ -23,6 +23,12 @@ export const newsletterFormAction = `${platformUrl}/forms/2149740620/form_submis
 export const samplePackFormAction = `${platformUrl}/forms/2149766789/form_submissions`;
 
 /**
+ * Kajabi form for the Christmas giveaway on /christmas-giveaway/ (form 2149806087): first name, email and
+ * `form_submission[custom_1]` ("Why are you learning French?").
+ */
+export const giveawayFormAction = `${platformUrl}/forms/2149806087/form_submissions`;
+
+/**
  * Cloudflare Web Analytics site token (public: it ends up in every page). Cookieless, so no
  * consent banner is needed. BaseLayout loads the beacon in production builds only; an empty
  * string removes it.
