@@ -13,6 +13,11 @@ import NewsletterSection from '../components/home/NewsletterSection.astro';
 import FooterCTA from '../components/home/FooterCTA.astro';
 import SectionDots from '../components/home/SectionDots.astro';
 import Reveal from '../components/ui/Reveal.astro';
+import GiveawayBanner from '../components/home/GiveawayBanner.astro';
+import { GIVEAWAY_CLOSES_AT } from '../data/giveaway';
+
+// Christmas giveaway banner until entries close (the daily deploy removes it afterwards)
+const showGiveaway = Date.now() <= Date.parse(GIVEAWAY_CLOSES_AT);
 ---
 
 <BaseLayout
@@ -23,6 +28,7 @@ import Reveal from '../components/ui/Reveal.astro';
   <SectionDots />
 
   <div data-snap data-label="Home" class="page-block"><Hero /></div>
+  {showGiveaway && <div data-snap data-label="Giveaway" class="page-block"><GiveawayBanner /></div>}
   <div data-snap data-label="Grammar" class="page-block"><GrammarPart /></div>
   <div data-snap data-label="Daily Immersion" class="page-block"><ImmersionPart /></div>
   <div data-snap data-label="Live sessions" class="page-block"><LivePart /></div>
