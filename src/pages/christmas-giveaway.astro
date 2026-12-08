@@ -11,10 +11,11 @@ import { Content as RulesEn } from '../content/giveaway/rules-en.md';
 import { Content as RulesFr } from '../content/giveaway/rules-fr.md';
 import { giveawayFormAction, platformUrl, platformHost } from '../config/site';
 import { breadcrumbs, publicFileUrl } from '../utils/schema';
+import { GIVEAWAY_OPENS_AT, GIVEAWAY_CLOSES_AT } from '../data/giveaway';
 
-// Paris is UTC+1 in December: 00:00 Paris = 23:00 UTC the day before, 23:59 Paris = 22:59 UTC.
-const OPENS_AT = '2026-12-07T23:00:00Z';  // 8 December 2026, 00:00 Paris
-const CLOSES_AT = '2026-12-22T22:59:59Z'; // 22 December 2026, 23:59 Paris
+// Dates in src/data/giveaway.ts (shared with the homepage banner)
+const OPENS_AT = GIVEAWAY_OPENS_AT;
+const CLOSES_AT = GIVEAWAY_CLOSES_AT;
 const now = Date.now();
 const initialState = now < Date.parse(OPENS_AT) ? 'upcoming' : now <= Date.parse(CLOSES_AT) ? 'open' : 'closed';
 
