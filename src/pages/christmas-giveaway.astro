@@ -21,7 +21,7 @@ const initialState = now < Date.parse(OPENS_AT) ? 'upcoming' : now <= Date.parse
 
 const title = 'Christmas Giveaway – Win Lifetime Access | Liminal French';
 const description =
-  'Win lifetime access to Liminal French, the French membership from A1 to B2. Free to enter, worldwide, 18+. Entries close 22 December 2026.';
+  'Win lifetime access to Liminal French, the French membership from A1 to B2. Free to enter, worldwide, 18+, and every participant gets a little gift. Entries close 22 December 2026.';
 // TODO: a dedicated 1200×630 giveaway image (e.g. /images/christmas-giveaway.png); the profile picture meanwhile.
 const ogImage = publicFileUrl('/images/hero-profile.png');
 
@@ -64,7 +64,7 @@ const included = [
         <span style="font-weight: var(--weight-bold)"> to Liminal French.</span>
       </h1>
       <p class="mx-auto mb-3 max-w-[560px] text-base leading-[1.65] text-body md:text-[17px]">
-        One learner wins the whole membership, for life. Free to enter, worldwide.
+        One learner wins the whole membership, for life, and every participant gets a little gift. Free to enter, worldwide.
       </p>
       <p class="mb-8 text-[15px] font-semibold text-title">
         <span class="show-upcoming">Entries open 8 December 2026 and close 22 December 2026, 23:59 (Paris time).</span>
@@ -105,6 +105,7 @@ const included = [
           ))}
         </ol>
         <p class="mt-5 text-[15px] leading-[1.6] text-muted">
+          Every participant gets a little gift, whether they win or not.
           Free, no purchase necessary, one entry per person, open to anyone 18+ worldwide (where local law allows).
           You can comment “NOËL” under my Instagram or Facebook posts to get the link by DM, but commenting is optional.
         </p>
