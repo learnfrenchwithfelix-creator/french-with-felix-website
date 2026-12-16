@@ -1,6 +1,6 @@
 // The grammar course curriculum, shown on the homepage (GrammarPart.astro).
 // Source: the owner's Google Sheet "Video content prep" (tabs A1, A2, B1), lesson topics in course order,
-// written up in English for the site. Update it here when lessons are added.
+// written up in English for the site. Only finished lessons ("Fini" ticked) are listed; methodology rows are left out. Update it here when lessons are added.
 
 export interface CurriculumLevel {
   level: 'A1' | 'A2' | 'B1' | 'B2';
@@ -71,15 +71,24 @@ export const curriculum: CurriculumLevel[] = [
   {
     level: 'B1',
     lessons: [
-      'The subjunctive',
-      'Putting the emphasis on a word',
-      'Reported speech',
-      'The gerund',
-      'The sequence of tenses',
-      'The future perfect',
-      'Nominalization',
-      'The passive voice',
       'The pluperfect',
+      'Relative pronouns: dont, ce qui, ce que',
+      'Putting the emphasis on a word',
+      'Hypotheses: si + present, si + imparfait',
+      'The past conditional: regrets & reproaches',
+      'The future perfect',
+      'The subjunctive (1): formation, necessity & will',
+      'The subjunctive (2): feelings, doubt, subjunctive vs indicative',
+      'Cause & consequence',
+      'Purpose, opposition & concession',
+      'Advanced time expressions',
+      'The gerund',
+      'The passive voice',
+      'Reported speech in the present',
+      'Reported speech in the past & the sequence of tenses',
+      'Advanced indefinites: aucun, plusieurs, certains…',
+      'The passé simple (recognition only)',
+      'Nominalization',
     ],
   },
 ];

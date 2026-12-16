@@ -37,7 +37,7 @@ export interface QuizQuestion {
 
 /** How much there is in the membership, quoted as "over N" on the homepage and /look-inside/ */
 export const membershipCounts = {
-  grammarLessons: 50,
+  grammarLessons: 60,
   immersionTexts: 120,
   livesPerWeek: 3,
 };
