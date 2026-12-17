@@ -1,0 +1,1530 @@
+1
+00:00:00,000 --> 00:00:05,920
+Bonjour et bienvenue dans une nouvelle vidéo,
+dans un nouveau podcast.
+
+2
+00:00:06,540 --> 00:00:12,240
+Avant de commencer, je voulais
+vous dire que j'ai fini de publier
+
+3
+00:00:12,280 --> 00:00:15,600
+le cours B1 sur la communauté privée.
+
+4
+00:00:15,640 --> 00:00:21,000
+Donc maintenant, il y a un peu plus
+de 100 vidéos de cours de grammaire
+
+5
+00:00:21,040 --> 00:00:24,760
+avec de l'immersion pour
+apprendre le français.
+
+6
+00:00:24,920 --> 00:00:28,600
+Et également,
+on fait trois lives par semaine.
+
+7
+00:00:28,640 --> 00:00:34,640
+Et en ce moment, il y a en moyenne
+un à trois élèves par session live.
+
+8
+00:00:34,680 --> 00:00:40,180
+Donc, si vous voulez parler avec moi,
+c'est l'occasion idéale.
+
+9
+00:00:40,300 --> 00:00:43,320
+Je vous mets le lien dans la description.
+
+10
+00:00:43,920 --> 00:00:49,440
+Également, il y a un jeu concours Noël,
+spécial Noël, pour
+
+11
+00:00:49,480 --> 00:00:55,440
+gagner un accès à vie,
+donc un accès gratuit à vie pour toujours.
+
+12
+00:00:55,480 --> 00:01:00,640
+Et pareil, je vous mets le lien dans
+la description et dans le commentaire
+
+13
+00:01:00,680 --> 00:01:04,520
+épinglé. Bon, ça c'était
+pour la partie promo.
+
+14
+00:01:04,800 --> 00:01:10,520
+Maintenant, aujourd'hui en fait,
+je voulais faire cette vidéo pour parler du sujet
+
+15
+00:01:10,560 --> 00:01:13,200
+de l'intelligence artificielle.
+
+16
+00:01:13,420 --> 00:01:18,500
+Bien évidemment, c'est un sujet très
+intéressant parce que c'est un sujet
+
+17
+00:01:18,540 --> 00:01:23,780
+d'actualité, mais également parce
+que c'est un sujet qui concerne
+
+18
+00:01:23,820 --> 00:01:25,960
+l'apprentissage des langues.
+
+19
+00:01:26,000 --> 00:01:31,760
+L'intelligence artificielle,
+c'est un outil formidable pour
+
+20
+00:01:31,800 --> 00:01:37,580
+apprendre une langue, mais je pense
+qu'il faut faire attention à la
+
+21
+00:01:37,620 --> 00:01:41,840
+manière dont on utilise
+l'intelligence artificielle.
+
+22
+00:01:41,880 --> 00:01:46,860
+Il faut faire attention à comment
+on utilise l'intelligence
+
+23
+00:01:46,900 --> 00:01:50,620
+artificielle.
+Ça peut être contre-productif.
+
+24
+00:01:50,660 --> 00:01:55,220
+C'est-à-dire que vous pouvez avoir
+l'impression que c'est très utile,
+
+25
+00:01:55,260 --> 00:02:00,980
+que c'est très bénéfique,
+alors qu'en fait, ce n'est pas du tout
+
+26
+00:02:01,020 --> 00:02:04,320
+productif, c'est contre-productif.
+
+27
+00:02:04,480 --> 00:02:09,700
+Et la raison, je pense que déjà,
+on voit de plus en plus d'outils
+
+28
+00:02:09,740 --> 00:02:13,200
+d'apprentissage des
+langues boostés à l'IA.
+
+29
+00:02:13,240 --> 00:02:16,880
+Donc maintenant, vous avez plein
+d'outils pour parler avec une IA,
+
+30
+00:02:16,920 --> 00:02:22,720
+pour apprendre, etc. Et peut-être que vous,
+vous utilisez ChatGPT ou Claude
+
+31
+00:02:22,760 --> 00:02:25,100
+pour apprendre une langue.
+
+32
+00:02:25,140 --> 00:02:29,840
+Mais mon premier point, c'est qu'il faut
+faire attention à la manière dont on
+
+33
+00:02:29,880 --> 00:02:33,040
+utilise l'intelligence artificielle.
+
+34
+00:02:33,100 --> 00:02:38,400
+Il y a une vidéo que j'ai regardée
+d'une interview sur l'intelligence
+
+35
+00:02:38,440 --> 00:02:41,260
+artificielle. Je vous mettrai
+le lien dans la description.
+
+36
+00:02:41,300 --> 00:02:46,560
+Et en fait, la personne, elle dit qu'un des
+risques de l'intelligence artificielle,
+
+37
+00:02:46,600 --> 00:02:49,840
+c'est l'appauvrissement intellectuel.
+
+38
+00:02:49,880 --> 00:02:53,100
+Appauvrissement,
+ça vient de « pauvre », pour…
+
+39
+00:02:53,140 --> 00:02:56,560
+Donc appauvrissement,
+c'est devenir pauvre.
+
+40
+00:02:56,600 --> 00:03:02,060
+L'appauvrissement intellectuel,
+c'est devenir pauvre intellectuellement.
+
+41
+00:03:02,100 --> 00:03:07,340
+Ça veut dire moins utiliser notre
+cerveau parce qu'on utilise
+
+42
+00:03:07,380 --> 00:03:09,560
+l'intelligence artificielle.
+
+43
+00:03:09,600 --> 00:03:15,040
+Et personnellement, je l'ai vraiment vu,
+j'ai vraiment eu une expérience
+
+44
+00:03:15,080 --> 00:03:19,860
+personnelle avec ça,
+puisque j'utilise beaucoup Claude.
+
+45
+00:03:19,900 --> 00:03:25,120
+Et en fait, à un moment,
+je me suis rendu compte, j'ai réalisé que
+
+46
+00:03:25,160 --> 00:03:30,540
+je commençais à tout demander
+à Claude, à tel point
+
+47
+00:03:30,580 --> 00:03:35,900
+qu'un jour, je voulais calculer,
+alors c'est un peu bête,
+
+48
+00:03:35,940 --> 00:03:41,900
+mais je voulais calculer combien
+me coûtait un trajet en voiture.
+
+49
+00:03:41,940 --> 00:03:46,760
+Donc, je devais prendre ma voiture pour
+aller quelque part et je me suis dit :
+
+50
+00:03:46,800 --> 00:03:49,440
+mais combien ça me coûte en essence ?
+
+51
+00:03:49,540 --> 00:03:52,400
+Parce qu'en ce moment,
+l'essence est chère.
+
+52
+00:03:52,440 --> 00:03:55,080
+Et donc, je me suis posé cette question.
+
+53
+00:03:55,420 --> 00:04:01,180
+Je sais que ma voiture consomme 6
+litres d'essence pour 100 kilomètres.
+
+54
+00:04:01,480 --> 00:04:06,920
+J'ai regardé le trajet sur Google Maps,
+je crois que c'était 7 km,
+
+55
+00:04:06,960 --> 00:04:12,540
+et là je me suis dit : je vais donner les
+informations à Claude et il va me donner
+
+56
+00:04:12,580 --> 00:04:18,500
+la réponse. Et après, j'ai eu un
+petit flash, j'ai eu une prise de
+
+57
+00:04:18,540 --> 00:04:23,980
+conscience, j'ai réalisé qu'en fait,
+c'était un calcul super simple
+
+58
+00:04:24,020 --> 00:04:29,920
+et que par automatisme,
+j'allais demander à Claude la solution.
+
+59
+00:04:29,960 --> 00:04:35,000
+C'est un calcul super simple parce
+que c'est un produit en croix.
+
+60
+00:04:35,040 --> 00:04:36,780
+Je vais vous donner un exemple.
+
+61
+00:04:36,880 --> 00:04:41,380
+Mais un produit en croix,
+c'est vraiment ce qu'on apprend à l'école.
+
+62
+00:04:41,460 --> 00:04:45,540
+Et du coup, normalement,
+c'est facile à calculer.
+
+63
+00:04:45,820 --> 00:04:48,740
+Ça, c'est ce qu'on appelle
+un produit en croix.
+
+64
+00:04:48,780 --> 00:04:50,200
+Je ne sais pas si vous voyez.
+
+65
+00:04:50,780 --> 00:04:56,000
+Mais du coup, j'ai trois paramètres
+et je cherche le dernier.
+
+66
+00:04:56,040 --> 00:04:58,240
+Et donc, c'est très facile à calculer.
+
+67
+00:04:58,280 --> 00:05:01,240
+C'est une multiplication et une division.
+
+68
+00:05:01,280 --> 00:05:05,620
+Et en plus de ça, j'ai un stylo
+magnifique pour calculer.
+
+69
+00:05:05,660 --> 00:05:09,520
+Et donc là, en gros, le produit
+en croix, il est plutôt simple.
+
+70
+00:05:09,660 --> 00:05:12,820
+C'est-à-dire que je sais que je vais…
+
+71
+00:05:12,860 --> 00:05:17,380
+Je sais, pardon, que pour 100 km,
+je consomme 6 litres.
+
+72
+00:05:17,440 --> 00:05:20,940
+Je sais que la distance fait 7 km.
+
+73
+00:05:21,040 --> 00:05:25,360
+Et du coup, j'ai envie de savoir
+combien d'essence je vais consommer.
+
+74
+00:05:25,400 --> 00:05:31,100
+Et donc ça, ça fait 7
+fois 6 divisé par 100.
+
+75
+00:05:31,220 --> 00:05:33,140
+C'est exactement ça.
+
+76
+00:05:34,840 --> 00:05:40,420
+Et ça donc, par automatisme,
+j'allais tout donner à Claude et
+
+77
+00:05:40,460 --> 00:05:43,760
+je n'allais pas utiliser mon
+cerveau, tout simplement.
+
+78
+00:05:43,900 --> 00:05:49,820
+Et ça, c'est vrai que cet appauvrissement
+intellectuel, ça fait assez
+
+79
+00:05:49,860 --> 00:05:53,760
+peur. Je veux dire,
+si personnellement, j'ai grandi…
+
+80
+00:05:53,800 --> 00:05:59,200
+Quand j'étais jeune, il y avait déjà
+des ordinateurs, mais c'était Windows
+
+81
+00:05:59,240 --> 00:06:05,000
+98, Windows XP, etc. Donc,
+ce n'était pas des machines
+
+82
+00:06:05,040 --> 00:06:09,560
+de pointe, ce n'était pas de
+l'intelligence artificielle.
+
+83
+00:06:09,720 --> 00:06:15,620
+Et si je perds cette habitude de
+réfléchir, de prendre deux minutes
+
+84
+00:06:15,660 --> 00:06:19,440
+pour réfléchir, je me dis que
+pour les nouvelles générations,
+
+85
+00:06:19,480 --> 00:06:22,600
+ça risque d'être assez dangereux.
+
+86
+00:06:22,640 --> 00:06:27,900
+Et en fait, quand j'ai vu ça,
+je me suis dit : est-ce que c'est aussi
+
+87
+00:06:27,940 --> 00:06:30,240
+valable pour l'apprentissage des langues ?
+
+88
+00:06:30,280 --> 00:06:34,580
+J'apprends le japonais,
+ça fait 5 ans maintenant, bientôt 6 ans,
+
+89
+00:06:34,620 --> 00:06:37,360
+que j'apprends le japonais en autodidacte.
+
+90
+00:06:37,400 --> 00:06:43,280
+Et donc, comme je suis autodidacte,
+j'utilise beaucoup l'intelligence artificielle.
+
+91
+00:06:43,320 --> 00:06:48,220
+Mais en fait, j'utilise aussi l'intelligence
+artificielle pour mes étudiants.
+
+92
+00:06:48,260 --> 00:06:50,540
+Du coup, je me suis posé cette question.
+
+93
+00:06:50,580 --> 00:06:55,320
+Et en fait, ma conclusion,
+mon opinion sur cette question,
+
+94
+00:06:55,360 --> 00:07:01,100
+c'est que la technologie peut évoluer
+très rapidement, mais notre corps,
+
+95
+00:07:01,140 --> 00:07:03,480
+il n'évolue pas aussi rapidement.
+
+96
+00:07:03,520 --> 00:07:09,300
+Et donc, notre cerveau,
+il a toujours la même capacité à calculer,
+
+97
+00:07:09,340 --> 00:07:14,320
+à mémoriser, etc. Et donc,
+ce que je veux dire par là, c'est que
+
+98
+00:07:14,360 --> 00:07:19,340
+même si l'intelligence artificielle
+est très intelligente,
+
+99
+00:07:19,380 --> 00:07:24,480
+nous, on est toujours aussi intelligents
+qu'avant, on n'est pas devenus plus
+
+100
+00:07:24,520 --> 00:07:28,720
+intelligents. Et donc, le travail
+de l'intelligence artificielle,
+
+101
+00:07:28,760 --> 00:07:34,320
+ça va être de nous aider à
+progresser, mais après, notre
+
+102
+00:07:34,360 --> 00:07:37,180
+progression, elle ne va
+pas aller plus vite.
+
+103
+00:07:37,220 --> 00:07:42,400
+Notre cerveau, c'est toujours le même,
+et donc il ne va pas réfléchir plus vite.
+
+104
+00:07:42,440 --> 00:07:47,240
+Ce que je veux dire, c'est que
+même si vous utilisez des outils,
+
+105
+00:07:47,280 --> 00:07:50,800
+des applications boostées à
+l'intelligence artificielle,
+
+106
+00:07:50,840 --> 00:07:55,260
+avec le dernier modèle Claude,
+le dernier modèle ChatGPT,
+
+107
+00:07:55,300 --> 00:08:00,240
+etc., si vous n'utilisez pas
+votre cerveau, vous n'allez pas
+
+108
+00:08:00,280 --> 00:08:05,020
+progresser. Et pour prendre un
+autre exemple avec le sport,
+
+109
+00:08:05,060 --> 00:08:10,760
+par exemple, si vous voulez courir,
+vous pouvez acheter les meilleures chaussures de
+
+110
+00:08:10,800 --> 00:08:16,140
+course, les Nike je ne sais quoi ou
+les Adidas je ne sais quoi à 350
+
+111
+00:08:16,180 --> 00:08:20,640
+euros. Si vous ne courez pas,
+vous n'allez pas progresser.
+
+112
+00:08:20,680 --> 00:08:25,480
+En fait, ça, ce sont des outils qui vous
+aident à progresser plus rapidement,
+
+113
+00:08:25,960 --> 00:08:29,660
+mais il y a toujours la même limite,
+qui est votre propre corps.
+
+114
+00:08:29,700 --> 00:08:32,440
+Quand vous courez, la limite,
+c'est votre corps.
+
+115
+00:08:32,600 --> 00:08:38,360
+Votre corps, il a besoin de temps pour
+progresser, il a besoin de temps pour
+
+116
+00:08:38,400 --> 00:08:43,100
+construire du muscle,
+pour pouvoir courir de plus en plus vite,
+
+117
+00:08:43,140 --> 00:08:46,100
+et votre cerveau,
+c'est exactement la même chose.
+
+118
+00:08:46,140 --> 00:08:50,820
+Vous pouvez demander ce que vous
+voulez à Claude, à ChatGPT,
+
+119
+00:08:50,860 --> 00:08:54,380
+mais ensuite,
+il faut travailler avec votre cerveau.
+
+120
+00:08:54,420 --> 00:08:57,480
+Il faut apprendre à mémoriser
+un peu tous les jours.
+
+121
+00:08:57,520 --> 00:09:01,460
+Il faut lire du français,
+il faut écouter, etc.
+
+122
+00:09:01,580 --> 00:09:05,520
+pour que votre cerveau,
+il puisse progresser.
+
+123
+00:09:05,700 --> 00:09:11,460
+Et en fait, l'intelligence artificielle,
+c'est un outil qui va vous
+
+124
+00:09:11,500 --> 00:09:17,280
+aider à structurer votre apprentissage,
+à vous donner les bonnes informations,
+
+125
+00:09:17,320 --> 00:09:19,760
+les informations les plus personnalisées.
+
+126
+00:09:19,880 --> 00:09:22,940
+Mais ensuite, le travail,
+c'est vous qui le faites.
+
+127
+00:09:22,980 --> 00:09:27,340
+C'est vous qui allez lire, c'est vous qui
+allez écrire, c'est vous qui allez écouter
+
+128
+00:09:27,380 --> 00:09:32,480
+en français. Pour vous donner un exemple,
+ce que j'aime beaucoup faire avec
+
+129
+00:09:32,520 --> 00:09:38,100
+l'intelligence artificielle,
+c'est générer des textes et des audios
+
+130
+00:09:38,140 --> 00:09:40,540
+personnalisés pour mes étudiants.
+
+131
+00:09:40,740 --> 00:09:46,300
+Par exemple, je sais que tel ou tel étudiant
+est niveau A2 et je sais qu'il aime
+
+132
+00:09:46,340 --> 00:09:49,100
+tel ou tel sport ou
+qu'il aime la politique.
+
+133
+00:09:49,440 --> 00:09:53,060
+Donc dans ces cas-là, ce que je fais,
+c'est que je vais voir Claude,
+
+134
+00:09:53,100 --> 00:09:58,620
+je lui dis : écris-moi un texte
+sur ce sujet avec X mots,
+
+135
+00:09:58,660 --> 00:10:00,380
+avec 900 mots par exemple.
+
+136
+00:10:00,500 --> 00:10:04,460
+Ensuite, je génère un audio avec
+ma voix que j'ai dupliquée,
+
+137
+00:10:04,500 --> 00:10:10,340
+ça fait un peu Black Mirror, mais comme ça,
+l'étudiant a l'audio et il a un texte
+
+138
+00:10:10,380 --> 00:10:14,620
+100 % personnalisé. Ça,
+sans l'intelligence artificielle,
+
+139
+00:10:14,660 --> 00:10:19,920
+ce serait impossible parce que je devrais
+écrire un texte pour chaque étudiant et
+
+140
+00:10:19,960 --> 00:10:22,140
+donc ça prendrait énormément de temps.
+
+141
+00:10:22,180 --> 00:10:27,420
+Et donc c'est impossible, sauf si les
+étudiants payent 200 euros par heure,
+
+142
+00:10:27,460 --> 00:10:30,920
+mais ce qui n'a pas de sens à mon avis.
+
+143
+00:10:31,180 --> 00:10:33,520
+Du coup, ça, c'est quelque
+chose que j'aime beaucoup.
+
+144
+00:10:33,770 --> 00:10:37,540
+Et par exemple, c'est quelque chose que
+j'ai fait sur la communauté privée,
+
+145
+00:10:37,580 --> 00:10:39,820
+c'est qu'il y a des Daily Immersions.
+
+146
+00:10:39,860 --> 00:10:45,180
+C'est des petits textes à lire chaque
+jour sur des sujets variés avec un audio,
+
+147
+00:10:45,220 --> 00:10:49,180
+des decks Anki, des cartes
+mémoire, etc., des PDF.
+
+148
+00:10:49,280 --> 00:10:54,360
+Et ça, c'est une manière d'utiliser
+l'intelligence artificielle.
+
+149
+00:10:54,600 --> 00:10:57,920
+Mais ensuite, l'intelligence
+artificielle, c'est tout.
+
+150
+00:10:57,960 --> 00:11:00,620
+Après, c'est à vous de faire le travail.
+
+151
+00:11:00,720 --> 00:11:06,600
+Vous pouvez générer tous les textes que
+vous voulez, si vous ne passez pas de temps
+
+152
+00:11:06,640 --> 00:11:09,160
+à les lire, ça ne va pas marcher.
+
+153
+00:11:09,200 --> 00:11:13,900
+Et je pense que le piège dans
+lequel on tombe, c'est que,
+
+154
+00:11:13,940 --> 00:11:17,620
+parce qu'on a l'impression que
+l'intelligence artificielle est très rapide,
+
+155
+00:11:17,660 --> 00:11:23,460
+on a l'impression qu'en faisant beaucoup,
+en créant beaucoup de textes,
+
+156
+00:11:23,500 --> 00:11:25,740
+etc., on va aller plus vite.
+
+157
+00:11:25,780 --> 00:11:28,680
+Mais non, notre cerveau,
+il va toujours aussi vite.
+
+158
+00:11:28,720 --> 00:11:34,180
+Et donc, quand vous créez un texte,
+il vaut mieux passer beaucoup de temps à le
+
+159
+00:11:34,220 --> 00:11:38,820
+lire, à essayer de tout comprendre,
+pour ensuite passer à autre chose.
+
+160
+00:11:38,860 --> 00:11:43,800
+Mais en fait, si vous ne faites pas
+cet effort, ça ne va pas être utile.
+
+161
+00:11:43,860 --> 00:11:47,940
+Et j'ai fait exactement cette
+erreur avec mon japonais.
+
+162
+00:11:47,980 --> 00:11:53,920
+C'est-à-dire que j'utilise Claude
+pour écrire en japonais et j'essaye
+
+163
+00:11:53,960 --> 00:11:57,740
+un peu régulièrement, là ça fait
+un moment que je n'ai pas écrit,
+
+164
+00:11:57,780 --> 00:12:03,160
+mais j'essaye régulièrement d'écrire
+un peu en japonais sur des sujets
+
+165
+00:12:03,200 --> 00:12:08,860
+variés. Et donc après, je dis à Claude :
+corrige mes erreurs et explique-moi
+
+166
+00:12:08,900 --> 00:12:13,560
+mes erreurs. Le problème, c'est que j'écris,
+j'envoie à Claude et après,
+
+167
+00:12:13,600 --> 00:12:18,200
+je le vois écrire tout son rapport,
+tout le bilan avec toutes mes erreurs.
+
+168
+00:12:18,240 --> 00:12:22,220
+Je regarde rapidement et après,
+je passe à autre chose.
+
+169
+00:12:22,300 --> 00:12:28,160
+Et en fait, ça, c'est vraiment contre-productif,
+parce que ce qu'il y a vraiment de
+
+170
+00:12:28,200 --> 00:12:31,400
+la valeur, quand j'écris quelque chose
+et quand je reçois une correction,
+
+171
+00:12:31,440 --> 00:12:36,320
+c'est de passer du temps à essayer de
+comprendre, à essayer de bien comprendre
+
+172
+00:12:36,360 --> 00:12:38,480
+pourquoi j'ai fait une erreur, etc.
+
+173
+00:12:38,520 --> 00:12:44,380
+Mais parce que Claude me le donne
+très rapidement et très facilement,
+
+174
+00:12:44,420 --> 00:12:48,380
+j'ai l'impression que c'est bon,
+j'ai fait mon travail, j'ai étudié,
+
+175
+00:12:48,420 --> 00:12:52,180
+je passe à autre chose. Et en fait,
+j'ai l'impression que ça,
+
+176
+00:12:52,220 --> 00:12:53,420
+ça
+
+177
+00:12:56,000 --> 00:12:59,700
+nous donne l'impression qu'on travaille
+rapidement, mais qu'au final,
+
+178
+00:12:59,740 --> 00:13:01,480
+en fait, on n'apprend rien.
+
+179
+00:13:01,520 --> 00:13:06,200
+Et le contre-exemple parfait,
+c'est quand vous avez un livre,
+
+180
+00:13:06,240 --> 00:13:11,940
+quand vous êtes assis devant un livre
+dans une bibliothèque et que vous devez
+
+181
+00:13:11,980 --> 00:13:15,540
+lire et essayer de comprendre
+quelque chose en français,
+
+182
+00:13:15,580 --> 00:13:19,240
+par exemple. Eh bien,
+si vous êtes tout seul avec votre livre,
+
+183
+00:13:19,280 --> 00:13:25,120
+vous allez passer en mode détective et
+vous allez essayer de comprendre chaque
+
+184
+00:13:25,160 --> 00:13:27,120
+phrase, vous allez essayer de trouver
+
+185
+00:13:28,140 --> 00:13:30,840
+tel ou tel mot, telle ou telle structure.
+
+186
+00:13:30,980 --> 00:13:36,920
+Et ça, c'est pareil quand, par exemple,
+je peux regarder un article en japonais
+
+187
+00:13:36,960 --> 00:13:41,300
+sur Internet. J'ai mon outil
+pour créer des cartes mémoire,
+
+188
+00:13:41,340 --> 00:13:45,440
+des flashcards, et en fait,
+je peux tout traduire instantanément.
+
+189
+00:13:45,480 --> 00:13:47,880
+Et ça, c'est le piège par excellence.
+
+190
+00:13:47,920 --> 00:13:53,840
+Si je traduis tout instantanément
+et que je crée automatiquement des
+
+191
+00:13:53,880 --> 00:13:58,820
+flashcards, en fait,
+l'exercice perd tout son intérêt.
+
+192
+00:13:59,250 --> 00:14:04,740
+L'intérêt de lire et de créer des flashcards,
+c'est de passer du temps à essayer de
+
+193
+00:14:04,780 --> 00:14:10,280
+comprendre et, quand quelque chose bloque,
+d'essayer de comprendre au maximum et
+
+194
+00:14:10,320 --> 00:14:13,140
+puis ensuite créer une carte mémoire.
+
+195
+00:14:13,180 --> 00:14:19,140
+Et en fait, la flashcard, la carte mémoire,
+plus vous allez passer du temps à la
+
+196
+00:14:19,180 --> 00:14:21,800
+créer, plus elle va être efficace.
+
+197
+00:14:21,860 --> 00:14:23,400
+Et ça, c'est pareil pour tout.
+
+198
+00:14:23,440 --> 00:14:28,080
+Plus vous passez du temps à regarder
+une vidéo, à lire un texte,
+
+199
+00:14:28,120 --> 00:14:30,840
+etc., plus ça va être efficace.
+
+200
+00:14:30,880 --> 00:14:36,040
+Et même si l'intelligence artificielle
+est très rapide, même avec ça,
+
+201
+00:14:36,080 --> 00:14:39,720
+ça ne va pas changer.
+Votre cerveau est toujours aussi lent,
+
+202
+00:14:39,760 --> 00:14:44,780
+désolé, et il a toujours
+autant besoin de temps pour
+
+203
+00:14:44,820 --> 00:14:48,880
+digérer les informations. Et ça,
+ce n'est pas compressible.
+
+204
+00:14:48,920 --> 00:14:54,760
+Alors bon, je vais être un
+peu aigri une minute, mais
+
+205
+00:14:54,800 --> 00:14:59,120
+vous avez tous les marketings des
+applications et des plateformes qui disent…
+
+206
+00:14:59,160 --> 00:15:04,340
+J'ai vu récemment un
+« Devenez C2 en 6 mois »,
+
+207
+00:15:04,380 --> 00:15:10,320
+ce qui est peut-être possible,
+mais ce qui est extrêmement
+
+208
+00:15:10,360 --> 00:15:15,240
+difficile, je pense. Et donc ça,
+soi-disant parce que
+
+209
+00:15:15,280 --> 00:15:20,920
+l'application ou la plateforme
+utilise l'IA, vous pouvez peut-être
+
+210
+00:15:20,960 --> 00:15:25,860
+devenir C2 ou vous pourriez
+devenir C2 en six mois.
+
+211
+00:15:26,440 --> 00:15:32,400
+Et non. Enfin, je veux dire, la seule condition,
+c'est le temps que vous passez à
+
+212
+00:15:32,440 --> 00:15:35,220
+apprendre la langue, c'est le
+temps que vous passez à lire,
+
+213
+00:15:35,260 --> 00:15:40,020
+à écouter, à lire, à écrire, etc.
+
+214
+00:15:40,240 --> 00:15:44,300
+Et ça, qu'il y ait de
+l'intelligence artificielle ou non,
+
+215
+00:15:44,340 --> 00:15:49,340
+ça ne changera pas. Les étudiants que
+j'ai qui progressent le plus rapidement,
+
+216
+00:15:49,380 --> 00:15:53,600
+c'est des étudiants dont la langue
+maternelle est proche du français.
+
+217
+00:15:53,640 --> 00:15:56,500
+Par exemple, pour les Japonais,
+c'est plus difficile.
+
+218
+00:15:56,540 --> 00:16:00,480
+Mais c'est des étudiants qui,
+de manière générale,
+
+219
+00:16:01,200 --> 00:16:02,300
+travaillent tous les jours.
+
+220
+00:16:02,340 --> 00:16:06,780
+Et les étudiants, parmi les étudiants
+qui progressent le plus rapidement,
+
+221
+00:16:06,820 --> 00:16:11,410
+c'est des personnes qui vont écouter
+du français, qui vont lire pendant 2,
+
+222
+00:16:11,450 --> 00:16:17,360
+3 heures chaque jour. Alors, bien évidemment,
+on ne peut pas tous passer autant de
+
+223
+00:16:17,400 --> 00:16:20,460
+temps à lire, à écouter, etc.
+
+224
+00:16:20,840 --> 00:16:25,860
+Mais ce que je veux dire, c'est que quel
+que soit l'outil que vous utilisez,
+
+225
+00:16:25,900 --> 00:16:30,720
+il y a des méthodes à découvrir,
+à utiliser, ça, c'est important,
+
+226
+00:16:30,780 --> 00:16:34,660
+mais après, le plus important,
+c'est le temps que vous passez à apprendre.
+
+227
+00:16:36,160 --> 00:16:37,960
+Et ça, ce n'est pas compressible.
+
+228
+00:16:38,000 --> 00:16:42,520
+Ce n'est pas parce que vous utilisez
+l'intelligence artificielle que ça va devenir
+
+229
+00:16:42,560 --> 00:16:45,580
+plus rapide. Ça va prendre
+exactement le même temps.
+
+230
+00:16:45,620 --> 00:16:48,860
+Ce que vous pouvez demander à
+l'intelligence artificielle,
+
+231
+00:16:48,900 --> 00:16:52,720
+c'est de vous conseiller,
+de vous créer du contenu personnalisé,
+
+232
+00:16:52,760 --> 00:16:56,500
+ce genre de choses, mais le travail,
+après, il est le même.
+
+233
+00:16:56,580 --> 00:17:00,760
+Vous devez passer du temps
+à lire, à écouter, etc.
+
+234
+00:17:01,140 --> 00:17:04,280
+Et les outils ne
+remplaceront pas ce travail.
+
+235
+00:17:05,560 --> 00:17:10,840
+C'est aussi une des raisons pour laquelle
+c'est aussi satisfaisant d'apprendre une
+
+236
+00:17:10,880 --> 00:17:13,580
+langue. C'est que quand vous avez appris…
+
+237
+00:17:13,620 --> 00:17:16,780
+Enfin, il n'y a jamais vraiment
+de fin à l'apprentissage,
+
+238
+00:17:16,820 --> 00:17:21,040
+mais quand vous apprenez,
+quand vous commencez à pouvoir parler,
+
+239
+00:17:21,080 --> 00:17:26,820
+etc., la seule raison pour
+laquelle vous arrivez à parler,
+
+240
+00:17:26,860 --> 00:17:29,880
+à comprendre, c'est parce
+que vous avez étudié.
+
+241
+00:17:29,920 --> 00:17:32,940
+Le seul responsable dans
+l'histoire, c'est vous.
+
+242
+00:17:32,980 --> 00:17:34,580
+Et ça, c'est satisfaisant.
+
+243
+00:17:34,620 --> 00:17:38,200
+Une langue, on ne peut pas l'acheter,
+on ne peut pas payer.
+
+244
+00:17:38,240 --> 00:17:42,520
+On peut payer des cours, mais après,
+c'est pareil, vous devez travailler,
+
+245
+00:17:42,560 --> 00:17:46,240
+c'est tout. Vous pouvez avoir
+le meilleur outil possible,
+
+246
+00:17:46,280 --> 00:17:51,840
+vous devez faire marcher votre cerveau,
+vous devez utiliser votre tête pour
+
+247
+00:17:51,880 --> 00:17:54,840
+apprendre. Et donc ça,
+c'est vraiment le sujet de cette vidéo,
+
+248
+00:17:54,880 --> 00:18:00,840
+c'est : faites attention à ne pas croire
+que l'intelligence artificielle va
+
+249
+00:18:00,880 --> 00:18:02,960
+vous aider à apprendre plus vite.
+
+250
+00:18:03,200 --> 00:18:08,160
+L'intelligence artificielle vous aide,
+mais le travail reste le même.
+
+251
+00:18:08,580 --> 00:18:13,940
+Et je pense que dans ce monde où
+il y a énormément d'informations,
+
+252
+00:18:13,980 --> 00:18:19,300
+où il y a les réseaux sociaux, les IA,
+où on demande tout instantanément,
+
+253
+00:18:19,340 --> 00:18:23,760
+on demande à Claude de faire des
+produits en croix, ce genre de choses,
+
+254
+00:18:23,800 --> 00:18:28,980
+en fait, on peut trouver de la
+satisfaction à refaire quelque chose
+
+255
+00:18:29,020 --> 00:18:32,440
+calmement, à prendre le
+temps à faire quelque chose.
+
+256
+00:18:32,480 --> 00:18:37,980
+Je me rappelle, quand j'étais en études
+pour les concours pour les écoles
+
+257
+00:18:38,020 --> 00:18:42,980
+de commerce en France,
+on avait des examens, et un examen,
+
+258
+00:18:43,020 --> 00:18:46,700
+par exemple, de mathématiques
+ou de philosophie, en général,
+
+259
+00:18:46,740 --> 00:18:51,940
+c'était quatre heures. Et je me souviens
+qu'on était assis quatre heures à une table
+
+260
+00:18:51,980 --> 00:18:56,600
+avec un stylo et des feuilles
+et qu'on écrivait sur un sujet.
+
+261
+00:18:56,640 --> 00:18:59,320
+Et en fait, ce n'était pas…
+
+262
+00:18:59,360 --> 00:19:04,300
+ce n'était pas les meilleurs jours de ma vie,
+mais je me rappelle qu'il y avait
+
+263
+00:19:05,040 --> 00:19:07,360
+une vraie satisfaction, pardon,
+
+264
+00:19:08,300 --> 00:19:11,620
+intellectuelle à passer du
+temps à réfléchir sur un sujet.
+
+265
+00:19:11,660 --> 00:19:15,100
+Et ça, je pense que c'est pareil
+avec l'apprentissage des langues.
+
+266
+00:19:15,140 --> 00:19:21,000
+Quand vous mettez une vidéo en français
+pour écouter, essayez de prendre le
+
+267
+00:19:21,040 --> 00:19:26,740
+temps d'écouter vraiment. Essayez de
+prendre vraiment ce temps à essayer
+
+268
+00:19:26,780 --> 00:19:31,000
+de comprendre le français,
+à lire, à écrire, etc.
+
+269
+00:19:32,040 --> 00:19:37,580
+Tout va très vite. Il y a énormément
+d'informations et je pense que ce genre de
+
+270
+00:19:37,620 --> 00:19:40,580
+pratique, ça peut être
+vraiment satisfaisant.
+
+271
+00:19:40,620 --> 00:19:46,120
+Et je me rappelle que quand j'étais au Japon,
+avant de commencer à faire ces vidéos
+
+272
+00:19:46,160 --> 00:19:50,400
+YouTube, etc., j'avais commencé
+à écrire un peu des scripts,
+
+273
+00:19:50,440 --> 00:19:55,980
+et je me rappelle être allé dans une
+bibliothèque municipale dans la ville où
+
+274
+00:19:56,020 --> 00:20:01,360
+j'habitais, dans le quartier de Tokyo où
+j'habitais, et je me rappelle m'être assis
+
+275
+00:20:01,400 --> 00:20:05,720
+un après-midi à un bureau et à
+essayer d'écrire des choses,
+
+276
+00:20:05,760 --> 00:20:08,260
+etc. Ça, c'était très satisfaisant.
+
+277
+00:20:08,300 --> 00:20:13,980
+Le piège, c'est que quand on est sur un
+ordinateur, quand on est sur Internet,
+
+278
+00:20:14,020 --> 00:20:17,480
+on ouvre très vite un
+onglet avec Instagram.
+
+279
+00:20:18,820 --> 00:20:20,500
+Ça me le fait tout le temps.
+
+280
+00:20:20,540 --> 00:20:24,820
+Souvent, quand je regarde une
+vidéo en japonais sur Internet,
+
+281
+00:20:25,180 --> 00:20:28,820
+même quand j'écris sur Claude
+en japonais pour pratiquer,
+
+282
+00:20:29,120 --> 00:20:33,720
+très rapidement, j'ouvre Internet,
+j'ouvre un onglet, j'ouvre Instagram et je me
+
+283
+00:20:33,760 --> 00:20:35,720
+dis : mais pourquoi je fais ça ?
+
+284
+00:20:35,780 --> 00:20:40,160
+Et dans ma tête, je me dis : je fais une
+petite pause et ensuite je recommence.
+
+285
+00:20:40,200 --> 00:20:42,380
+Mais en fait, non,
+je n'ai pas besoin de ça.
+
+286
+00:20:42,420 --> 00:20:45,980
+C'est juste que je n'arrive plus à
+être concentré sur une seule chose,
+
+287
+00:20:46,020 --> 00:20:51,980
+et ça, c'est une sorte de discipline,
+mais c'est une discipline qui peut être très
+
+288
+00:20:52,020 --> 00:20:57,800
+satisfaisante, je pense.
+Donc il ne faut pas, je pense,
+
+289
+00:20:57,840 --> 00:21:00,440
+succomber au chant des sirènes.
+
+290
+00:21:00,480 --> 00:21:05,240
+Le truc de l'intelligence artificielle,
+de tout cet apprentissage rapide,
+
+291
+00:21:05,280 --> 00:21:10,920
+c'est un peu le chant des sirènes,
+comme dans le film Odyssée de Christopher Nolan.
+
+292
+00:21:10,960 --> 00:21:16,260
+Et c'est un peu ce truc qui vous dit :
+« Ça va devenir très facile grâce à
+
+293
+00:21:16,300 --> 00:21:19,340
+l'intelligence artificielle,
+l'apprentissage des langues,
+
+294
+00:21:19,380 --> 00:21:21,800
+ça va devenir quelque chose
+de très facile. » Non.
+
+295
+00:21:21,840 --> 00:21:26,440
+Ce n'est pas difficile, mais ça prend du temps,
+et c'est pour ça que ça a de la
+
+296
+00:21:26,480 --> 00:21:29,820
+valeur, c'est important.
+Parce que ça prend du temps.
+
+297
+00:21:29,860 --> 00:21:35,740
+Si vous pouviez acheter une
+langue comme dans Matrix,
+
+298
+00:21:35,780 --> 00:21:40,580
+vous mettez un CD et vous apprenez à faire
+du kung-fu, ou vous apprenez à parler
+
+299
+00:21:40,620 --> 00:21:45,340
+mandarin, espagnol et toutes les autres
+langues, ça n'aurait plus de valeur,
+
+300
+00:21:45,380 --> 00:21:47,200
+ça ne serait plus important.
+
+301
+00:21:47,340 --> 00:21:52,080
+Ce qui compte, c'est le temps que vous passez,
+et c'est ça qui fait qu'apprendre le
+
+302
+00:21:52,120 --> 00:21:55,140
+français, dans votre cas,
+c'est quelque chose d'important,
+
+303
+00:21:55,200 --> 00:21:57,260
+et c'est quelque chose qui a de la valeur.
+
+304
+00:21:57,380 --> 00:22:00,920
+Parce que la seule raison pour
+laquelle vous comprenez le français,
+
+305
+00:22:00,960 --> 00:22:05,600
+vous pouvez peut-être parler français,
+c'est parce que vous avez travaillé.
+
+306
+00:22:06,440 --> 00:22:11,660
+Voilà, c'était… c'est une vidéo
+qui met à l'honneur le travail.
+
+307
+00:22:11,700 --> 00:22:15,880
+Ça fait très message politique :
+on va travailler, on va travailler,
+
+308
+00:22:15,920 --> 00:22:21,720
+on va travailler, comme disait un politicien
+français, « travailler plus pour gagner
+
+309
+00:22:21,760 --> 00:22:26,240
+plus ». Mais l'objectif, c'est toujours
+que l'apprentissage des langues,
+
+310
+00:22:26,280 --> 00:22:27,640
+ce soit quelque chose de fun.
+
+311
+00:22:27,680 --> 00:22:33,160
+Mais il ne faut pas, voilà, tomber dans ce piège,
+parce que ça génère beaucoup de
+
+312
+00:22:33,200 --> 00:22:37,060
+frustration, et ça, c'est le pire,
+parce qu'après, vous allez arrêter.
+
+313
+00:22:37,100 --> 00:22:42,620
+Donc essayez de prendre du recul,
+de réfléchir : est-ce que cet outil
+
+314
+00:22:42,660 --> 00:22:47,400
+m'aide vraiment à apprendre ou est-ce
+que ça me donne juste l'impression
+
+315
+00:22:47,440 --> 00:22:52,100
+d'apprendre ? Voilà, j'espère
+que vous avez aimé ce podcast.
+
+316
+00:22:52,740 --> 00:22:55,960
+Si c'est le cas, laissez un
+commentaire et un petit j'aime.
+
+317
+00:22:56,000 --> 00:23:00,840
+N'hésitez pas à participer au jeu
+concours Noël pour la communauté privée,
+
+318
+00:23:00,880 --> 00:23:03,380
+et je vous dis à la prochaine.
