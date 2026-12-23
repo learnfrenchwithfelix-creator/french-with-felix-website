@@ -38,8 +38,13 @@ export interface QuizQuestion {
 /** How much there is in the membership, quoted as "over N" on the homepage and /look-inside/ */
 export const membershipCounts = {
   grammarLessons: 60,
+  /** Each lesson has two videos: the course and its immersion */
+  lessonVideos: 120,
   immersionTexts: 120,
-  livesPerWeek: 3,
+  /** Lesson PDFs + Daily Immersion PDFs */
+  pdfs: 200,
+  /** Exact number, not "over N" */
+  livesPerWeek: 10,
 };
 
 export const grammarLesson = {
@@ -178,7 +183,7 @@ export const dailyImmersion = {
 export const liveSession = {
   /** YouTube ID of a live session excerpt */
   youtubeId: 'vyzDJNDXemc',
-  /** Follows "3 live sessions every week, up to B2:" */
+  /** Follows "10 live sessions every week, for every level:" */
   caption: 'we read together, chat, tell stories and discuss, in French, with other learners.',
 };
 
@@ -192,7 +197,10 @@ export interface LiveSlot {
   levels: ('A1' | 'A2' | 'B1' | 'B2')[];
 }
 
-/** The weekly live sessions (1 hour each), shown on the homepage in the visitor's local time */
+/**
+ * The weekly live sessions (1 hour each), in the visitor's local time. NOT SHOWN since 2026-12-23: this is the
+ * old 3-session schedule. TODO: fill in the new one, then put <LiveSchedule /> back in LivePart.astro.
+ */
 export const liveSchedule: LiveSlot[] = [
   { day: 2, paris: '11:00', title: 'Reading + Grammar', levels: ['A1', 'A2'] },
   { day: 3, paris: '13:00', title: 'Reading + Grammar', levels: ['B1', 'B2'] },

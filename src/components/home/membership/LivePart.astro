@@ -1,23 +1,28 @@
 ---
 // Written in the first person: Félix speaking.
+// The weekly schedule (LiveSchedule.astro) is hidden until the new one is ready: see liveSchedule in look-inside.ts.
 import MembershipPart from './MembershipPart.astro';
-import LiveSchedule from './LiveSchedule.astro';
-import { membershipCounts } from '../../../data/look-inside';
+import VideoFacade from '../../look-inside/VideoFacade.astro';
+import { liveSession, membershipCounts } from '../../../data/look-inside';
 import { linkClass } from './styles';
 ---
 
 <MembershipPart number={3} label="Live sessions" headingLight="Live sessions," headingBold="with me." mediaWidth="wide" mediaRight>
-  <LiveSchedule slot="media" />
+  <div slot="media">
+    <VideoFacade
+      youtubeId={liveSession.youtubeId}
+      title="Watch an excerpt of a Liminal French live session"
+      href="/look-inside/#live-sessions"
+      todo="Excerpt of a live session: YouTube ID (liveSession.youtubeId)"
+    />
+  </div>
   <p class="mb-4 text-base leading-[1.65] text-body md:text-[17px]">
-    <strong>{membershipCounts.livesPerWeek} one-hour live sessions every week</strong>, and I run every one of them:
+    <strong>{membershipCounts.livesPerWeek} live sessions every week</strong>, for every level:
     I teach you, you ask me your questions, and we speak French together.
   </p>
   <p class="text-base leading-[1.65] text-body md:text-[17px]">
-    Two reading and grammar sessions, one for A1–A2 and one for B1–B2, where we read a text together and I explain
-    the grammar in it. Then a free discussion with a Q&amp;A, open to every level.
-  </p>
-  <p class="mt-4 text-[14px] leading-[1.6] text-muted">
-    Depending on attendance, the schedule may change to suit everyone's availability.
+    In the reading and grammar sessions, we read a text together and I explain the grammar in it. In the free
+    discussions, we chat in French and you get answers to your questions.
   </p>
   <a href="/look-inside/#live-sessions" class={linkClass}>Watch an excerpt →</a>
 </MembershipPart>

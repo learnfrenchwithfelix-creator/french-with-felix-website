@@ -68,7 +68,7 @@ import { grammarLesson, dailyImmersion, liveSession, membershipCounts } from '..
       <p data-reveal class="mb-8 text-[15px] text-muted">{grammarLesson.summary}</p>
 
       <p data-reveal class="mb-6 max-w-[640px] text-[15px] leading-[1.65] text-body">
-        The grammar course has <strong>over {membershipCounts.grammarLessons} lessons</strong>. This one is an excerpt of
+        The grammar course has <strong>over {membershipCounts.lessonVideos} videos across {membershipCounts.grammarLessons}+ lessons</strong>. This one is an excerpt of
         the A2 course: lesson {grammarLesson.lesson}, on the passé composé.
         Every lesson comes in two videos: the <strong>course</strong> explains the grammar step by step, then
         the <strong>immersion</strong> shows it at work in real, natural French.
@@ -117,6 +117,7 @@ import { grammarLesson, dailyImmersion, liveSession, membershipCounts } from '..
           <p>
             Every lesson and every Daily Immersion comes with a <strong>ready-made deck</strong>. Download it,
             import it into Anki (free on computer and Android, paid on iPhone) and start reviewing. No card-making.
+            In all, that's <strong>thousands of flashcards</strong>, along with <strong>over {membershipCounts.pdfs} PDFs</strong>.
           </p>
         </div>
       </div>
@@ -177,7 +178,7 @@ import { grammarLesson, dailyImmersion, liveSession, membershipCounts } from '..
         <span class="text-title">3.</span> Live sessions, every week
       </h2>
       <p data-reveal class="mb-8 text-[15px] text-muted">
-        <strong class="text-title">{membershipCounts.livesPerWeek} live sessions every week</strong>, up to B2: {liveSession.caption}
+        <strong class="text-title">{membershipCounts.livesPerWeek} live sessions every week</strong>, for every level: {liveSession.caption}
       </p>
       <div data-reveal>
         <VideoFacade
