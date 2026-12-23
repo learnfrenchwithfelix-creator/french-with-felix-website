@@ -1,16 +1,16 @@
 ---
-// One part of the membership on the homepage (grammar, Daily Immersion, live sessions, community), each in
+// One part of the membership on the homepage (grammar, Daily Immersion, community), each in
 // its own snap block: a numbered header, then a sample ("media" slot) beside its details (default slot).
 // Content: src/data/look-inside.ts; the full samples are on /look-inside/.
 import SectionHeader from '../../ui/SectionHeader.astro';
 
 interface Props {
-  /** 1–4, shown as "01 · Grammar" in the side label */
+  /** 1–3, shown as "01 · Grammar" in the side label */
   number: number;
   label: string;
   headingLight: string;
   headingBold: string;
-  /** Width of the sample column from `lg`: `wide` gives it more room (community chat, live schedule),
+  /** Width of the sample column from `lg`: `wide` gives it more room (community chat),
    *  `narrow` gives the details more room (grammar curriculum) */
   mediaWidth?: 'half' | 'wide' | 'narrow';
   /** Put the sample on the right from `lg` */

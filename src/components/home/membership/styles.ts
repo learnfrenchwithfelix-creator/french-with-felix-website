@@ -1,4 +1,4 @@
-// Shared classes of the homepage membership parts (MembershipPart.astro and the four parts)
+// Shared classes of the homepage membership parts (MembershipPart.astro and the three parts)
 export const listClass = 'flex flex-col gap-3 text-[15px] text-body';
 export const itemClass = 'flex items-center gap-3';
 /** Round marker in place of a file icon, same 32px footprint */
