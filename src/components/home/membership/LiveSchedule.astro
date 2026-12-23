@@ -1,86 +1,92 @@
 ---
-// The weekly live sessions (src/data/look-inside.ts › liveSchedule). The HTML shows Paris time; the script
-// converts each slot to the visitor's own time zone (daylight saving time included, on either side)
-// and keeps Paris time as a second line. Visitors in Paris's time zone, or without JS, just see Paris time.
-import Badge from '../../ui/Badge.astro';
-import { liveSchedule } from '../../../data/look-inside';
-
-const DAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
-/** "13:00" → "1 PM", "11:30" → "11:30 AM" */
-const label = (hhmm: string) => {
-  const [h, m] = hhmm.split(':').map(Number);
-  return `${h % 12 || 12}${m ? `:${String(m).padStart(2, '0')}` : ''} ${h < 12 ? 'AM' : 'PM'}`;
-};
+// The weekly live sessions (src/data/live-sessions.ts): the two daily time slots, then the programme of each day.
+// The HTML shows Paris time; the script adds the visitor's own time beside it (daylight saving time included,
+// on either side). Visitors on the same time as Paris, or without JS, just see Paris time.
+import SectionHeader from '../../ui/SectionHeader.astro';
+import { liveSlots, liveDays, liveHolidaysNote } from '../../../data/live-sessions';
 ---
 
-<div class="flex flex-col gap-3" data-live-schedule>
-  {liveSchedule.map((slot) => (
-    <div class="flex items-center justify-between gap-4 rounded-card border border-border bg-surface px-5 py-4 md:px-6">
-      <div class="min-w-0">
-        <p class="mb-1 font-mono text-[12px] font-medium uppercase tracking-[0.14em] text-accent">{DAYS[slot.day]}</p>
-        <p class="flex flex-wrap items-center gap-2 font-display text-[17px] font-bold text-title md:text-[19px]">
-          {slot.title}
-          {slot.levels.length
-            ? slot.levels.map((l) => <Badge level={l} />)
-            : <span class="inline-block rounded-full bg-accent px-[9px] py-[3px] text-[11px] font-semibold uppercase tracking-[0.08em] text-onAccent">All levels</span>}
-        </p>
-      </div>
-      <div class="shrink-0 text-right" data-day={slot.day} data-paris={slot.paris}>
-        <p class="font-mono text-[11px] uppercase tracking-[0.12em] text-muted" data-zone>Paris</p>
-        <p class="font-display text-[22px] font-bold leading-tight text-title md:text-[26px]" data-time>{label(slot.paris)}</p>
-        <p class="hidden text-[12px] text-muted" data-paris-line>{label(slot.paris)} in Paris</p>
-      </div>
+<section id="live-schedule" class="mx-auto max-w-[1180px] px-6 pb-28 md:px-12">
+  <SectionHeader eyebrow="Live schedule" headingLight="Live," headingBold="every weekday" gap="tight" eyebrowPosition="top" />
+
+  <div data-reveal class="grid grid-cols-1 items-start gap-8 lg:grid-cols-[1fr_1.6fr] lg:gap-12">
+    <div class="min-w-0">
+      <p class="mb-6 text-base leading-[1.65] text-body md:text-[17px]">
+        One live session a day, at two time slots. It's the same session at both: join the one that suits you.
+      </p>
+      <ul class="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-1" data-live-slots>
+        {liveSlots.map((slot) => (
+          <li class="rounded-card border border-border bg-surface px-5 py-4" data-start={slot.start} data-end={slot.end}>
+            <p class="mb-1 font-mono text-[12px] uppercase tracking-[0.1em] text-muted">{slot.label}</p>
+            <p class="font-display text-[22px] font-bold leading-tight text-accent">
+              {slot.start} – {slot.end} <span class="text-[15px] font-semibold">Paris</span>
+            </p>
+            <p class="mt-1 text-[15px] text-body" data-local hidden></p>
+          </li>
+        ))}
+      </ul>
     </div>
-  ))}
-  <p class="mt-1 text-center font-mono text-[11px] uppercase tracking-[0.12em] text-muted" data-schedule-note>1-hour sessions · Paris time</p>
-</div>
+
+    <div class="min-w-0">
+      <ul class="border-t border-border">
+        {liveDays.map((d) => (
+          <li class="grid grid-cols-1 gap-1 border-b border-border py-4 sm:grid-cols-[110px_1fr_60px] sm:items-baseline sm:gap-4">
+            <p class="font-mono text-[12px] uppercase tracking-[0.1em] text-muted">{d.day}</p>
+            <div class="min-w-0">
+              <p class="font-display text-[17px] font-bold text-title">{d.format}</p>
+              <p class="text-[15px] leading-[1.5] text-body">{d.description}</p>
+            </div>
+            <p class="text-[15px] text-muted sm:text-right">{d.level}</p>
+          </li>
+        ))}
+      </ul>
+      <p class="mt-4 text-[13px] leading-[1.5] text-muted">{liveHolidaysNote}</p>
+    </div>
+  </div>
+</section>
 
 <script>
   const PARIS = 'Europe/Paris';
-  const WEEKDAYS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+  const MINUTE = 60000;
 
-  /** Wall-clock fields of `date` in time zone `tz` */
-  const fields = (date: Date, tz: string) => {
+  /** The wall clock of time zone `tz` at `ms`, written as if it were UTC (so two clocks can be compared) */
+  const wallClock = (ms: number, tz: string) => {
     const parts = new Intl.DateTimeFormat('en-US', {
-      timeZone: tz, hourCycle: 'h23', weekday: 'short',
+      timeZone: tz, hourCycle: 'h23',
       year: 'numeric', month: 'numeric', day: 'numeric', hour: 'numeric', minute: 'numeric',
-    }).formatToParts(date);
-    const get = (type: string) => parts.find((p) => p.type === type)!.value;
-    return {
-      y: +get('year'), mo: +get('month'), d: +get('day'), h: +get('hour'), mi: +get('minute'),
-      weekday: WEEKDAYS.indexOf(get('weekday')),
-    };
+    }).formatToParts(new Date(ms));
+    const get = (type: string) => Number(parts.find((p) => p.type === type)!.value);
+    return Date.UTC(get('year'), get('month') - 1, get('day'), get('hour'), get('minute'));
   };
-  /** Paris's offset from UTC at `date`, in ms */
-  const parisOffset = (date: Date) => {
-    const f = fields(date, PARIS);
-    return Date.UTC(f.y, f.mo - 1, f.d, f.h, f.mi) - Math.floor(date.getTime() / 60000) * 60000;
+  /** The instant when Paris clocks show `wall` */
+  const fromParis = (wall: number) => {
+    const offset = (ms: number) => wallClock(ms, PARIS) - Math.floor(ms / MINUTE) * MINUTE;
+    return wall - offset(wall - offset(wall)); // second pass in case the clocks change in between
   };
-  /** The next time it's `day` (0–6) at hh:mm in Paris */
-  const nextInParis = (day: number, hh: number, mm: number) => {
-    const today = fields(new Date(), PARIS);
-    const wall = Date.UTC(today.y, today.mo - 1, today.d + ((day - today.weekday + 7) % 7), hh, mm);
-    let instant = wall - parisOffset(new Date(wall));
-    instant = wall - parisOffset(new Date(instant)); // second pass in case DST changes in between
-    return new Date(instant);
-  };
+  const hhmm = (wall: number) => new Date(wall).toISOString().slice(11, 16);
+  const dayOf = (wall: number) => Math.floor(wall / (24 * 60 * MINUTE));
 
   const zone = Intl.DateTimeFormat().resolvedOptions().timeZone;
-  document.querySelectorAll<HTMLElement>('[data-live-schedule]').forEach((schedule) => {
-    if (!zone || zone === PARIS) return;
+  if (zone) {
     const city = zone.split('/').pop()!.replace(/_/g, ' ');
-    schedule.querySelectorAll<HTMLElement>('[data-paris]').forEach((cell) => {
-      const day = Number(cell.dataset.day);
-      const [hh, mm] = cell.dataset.paris!.split(':').map(Number);
-      const start = nextInParis(day, hh, mm);
-      const local = fields(start, zone);
-      const time = new Intl.DateTimeFormat('en-US', {
-        timeZone: zone, hour: 'numeric', ...(local.mi ? { minute: '2-digit' } : {}),
-      }).format(start);
-      cell.querySelector('[data-zone]')!.textContent = city;
-      cell.querySelector('[data-time]')!.textContent = local.weekday === day ? time : `${time} (${WEEKDAYS[local.weekday]})`;
-      cell.querySelector('[data-paris-line]')!.classList.remove('hidden');
+    // Convert on the next weekday in Paris: its offset with the visitor's zone is the one that matters
+    const now = new Date(wallClock(Date.now(), PARIS));
+    const weekday = now.getUTCDay();
+    const wait = weekday === 6 ? 2 : weekday === 0 ? 1 : 0;
+    const paris = (time: string) => {
+      const [h, m] = time.split(':').map(Number);
+      return Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate() + wait, h, m);
+    };
+
+    document.querySelectorAll<HTMLElement>('[data-live-slots] [data-start]').forEach((slot) => {
+      const parisStart = paris(slot.dataset.start!);
+      const start = wallClock(fromParis(parisStart), zone);
+      if (start === parisStart) return; // same time as Paris: nothing to add
+      const end = wallClock(fromParis(paris(slot.dataset.end!)), zone);
+      const shift = dayOf(start) - dayOf(parisStart);
+      const line = slot.querySelector<HTMLElement>('[data-local]')!;
+      line.textContent = `${hhmm(start)} – ${hhmm(end)} your time (${city})${shift ? ` ${shift > 0 ? '+1' : '−1'} day` : ''}`;
+      line.hidden = false;
     });
-    schedule.querySelector('[data-schedule-note]')!.textContent = `1-hour sessions · times in your time zone (${city})`;
-  });
+  }
 </script>
