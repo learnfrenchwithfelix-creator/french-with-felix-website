@@ -175,10 +175,11 @@ import { grammarLesson, dailyImmersion, liveSession, membershipCounts } from '..
     <section id="live-sessions" class="scroll-mt-24">
       <p data-reveal class="mb-3 font-mono text-[12px] uppercase tracking-[0.1em] text-muted">Speak</p>
       <h2 data-reveal class="mb-3 font-display text-[clamp(1.6rem,3vw,2.1rem)] font-bold tracking-[-0.03em] text-title">
-        <span class="text-title">3.</span> Live sessions, every week
+        <span class="text-title">3.</span> Live sessions, every weekday
       </h2>
       <p data-reveal class="mb-8 text-[15px] text-muted">
-        <strong class="text-title">{membershipCounts.livesPerWeek} live sessions every week</strong>, for every level: {liveSession.caption}
+        <strong class="text-title">One live session a day, Monday to Friday</strong>, at two time slots: {liveSession.caption}{' '}
+        <a href="/#live-schedule" class="font-semibold text-accent">See the schedule →</a>
       </p>
       <div data-reveal>
         <VideoFacade

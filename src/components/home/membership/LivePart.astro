@@ -1,9 +1,9 @@
 ---
 // Written in the first person: Félix speaking.
-// The weekly schedule (LiveSchedule.astro) is hidden until the new one is ready: see liveSchedule in look-inside.ts.
+// The weekly schedule is the next block (LiveSchedule.astro).
 import MembershipPart from './MembershipPart.astro';
 import VideoFacade from '../../look-inside/VideoFacade.astro';
-import { liveSession, membershipCounts } from '../../../data/look-inside';
+import { liveSession } from '../../../data/look-inside';
 import { linkClass } from './styles';
 ---
 
@@ -17,12 +17,12 @@ import { linkClass } from './styles';
     />
   </div>
   <p class="mb-4 text-base leading-[1.65] text-body md:text-[17px]">
-    <strong>{membershipCounts.livesPerWeek} live sessions every week</strong>, for every level:
+    <strong>Daily live sessions, Monday to Friday</strong>, at two time slots:
     I teach you, you ask me your questions, and we speak French together.
   </p>
   <p class="text-base leading-[1.65] text-body md:text-[17px]">
-    In the reading and grammar sessions, we read a text together and I explain the grammar in it. In the free
-    discussions, we chat in French and you get answers to your questions.
+    Each day has its own format: a grammar class, a translation workshop, a reading, free talking and a themed
+    discussion.
   </p>
   <a href="/look-inside/#live-sessions" class={linkClass}>Watch an excerpt →</a>
 </MembershipPart>

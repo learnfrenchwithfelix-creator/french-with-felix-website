@@ -43,8 +43,6 @@ export const membershipCounts = {
   immersionTexts: 120,
   /** Lesson PDFs + Daily Immersion PDFs */
   pdfs: 200,
-  /** Exact number, not "over N" */
-  livesPerWeek: 10,
 };
 
 export const grammarLesson = {
@@ -183,29 +181,9 @@ export const dailyImmersion = {
 export const liveSession = {
   /** YouTube ID of a live session excerpt */
   youtubeId: 'vyzDJNDXemc',
-  /** Follows "10 live sessions every week, for every level:" */
-  caption: 'we read together, chat, tell stories and discuss, in French, with other learners.',
+  /** Follows "One live session a day, Monday to Friday, at two time slots:" */
+  caption: 'grammar, translation, reading and discussion, in French, with other learners.',
 };
-
-export interface LiveSlot {
-  /** Day of the week, 0 = Sunday … 6 = Saturday (Paris) */
-  day: number;
-  /** Start time in Paris, "HH:MM" (24 h); the page converts it to the visitor's time zone */
-  paris: string;
-  title: string;
-  /** Levels the session is for; empty = all levels */
-  levels: ('A1' | 'A2' | 'B1' | 'B2')[];
-}
-
-/**
- * The weekly live sessions (1 hour each), in the visitor's local time. NOT SHOWN since 2026-12-23: this is the
- * old 3-session schedule. TODO: fill in the new one, then put <LiveSchedule /> back in LivePart.astro.
- */
-export const liveSchedule: LiveSlot[] = [
-  { day: 2, paris: '11:00', title: 'Reading + Grammar', levels: ['A1', 'A2'] },
-  { day: 3, paris: '13:00', title: 'Reading + Grammar', levels: ['B1', 'B2'] },
-  { day: 4, paris: '17:00', title: 'Free discussion + Q&A', levels: [] },
-];
 
 export interface ChatMessage {
   /** "member" (shown anonymised) or "felix" */

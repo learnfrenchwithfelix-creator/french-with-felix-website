@@ -4,6 +4,7 @@ import Hero from '../components/home/Hero.astro';
 import GrammarPart from '../components/home/membership/GrammarPart.astro';
 import ImmersionPart from '../components/home/membership/ImmersionPart.astro';
 import LivePart from '../components/home/membership/LivePart.astro';
+import LiveSchedule from '../components/home/membership/LiveSchedule.astro';
 import CommunityPart from '../components/home/membership/CommunityPart.astro';
 import Pricing from '../components/home/Pricing.astro';
 import Philosophy from '../components/home/Philosophy.astro';
@@ -17,7 +18,7 @@ import Reveal from '../components/ui/Reveal.astro';
 
 <BaseLayout
   title="Learn French from Zero to Immersion | Liminal French"
-  description="Learn French from zero to immersion: grammar lessons, a podcast with full transcripts, live sessions and a community, from A1 to B2."
+  description="Learn French from zero to immersion: grammar lessons, a podcast with full transcripts, live sessions every weekday and a community, from A1 to B2."
 >
   <Reveal />
   <SectionDots />
@@ -26,6 +27,7 @@ import Reveal from '../components/ui/Reveal.astro';
   <div data-snap data-label="Grammar" class="page-block"><GrammarPart /></div>
   <div data-snap data-label="Daily Immersion" class="page-block"><ImmersionPart /></div>
   <div data-snap data-label="Live sessions" class="page-block"><LivePart /></div>
+  <div data-snap data-label="Live schedule" class="page-block"><LiveSchedule /></div>
   <div data-snap data-label="Community" class="page-block"><CommunityPart /></div>
   <div data-snap data-label="Philosophy" class="page-block"><Philosophy /></div>
   <div data-snap data-label="Pricing" class="page-block"><Pricing /></div>
