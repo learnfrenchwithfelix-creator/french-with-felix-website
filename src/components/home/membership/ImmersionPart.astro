@@ -42,6 +42,10 @@ const SHOWN_PARAGRAPHS = 3;
     <li class={itemClass}><FileIcon type="pdf" size={32} /><span><strong class="text-title">A PDF</strong>: the vocabulary and a sentence breakdown</span></li>
     <li class={itemClass}><FileIcon type="anki" size={32} /><span><strong class="text-title">An Anki deck</strong>, {dailyImmersion.deckSize} cards with audio</span></li>
   </ul>
+  <p class="mt-5 text-[14px] leading-[1.6] text-muted">
+    With the grammar lessons, that makes <strong class="text-title">over {membershipCounts.pdfs} PDFs</strong> and{' '}
+    <strong class="text-title">thousands of flashcards</strong>, ready to import into Anki.
+  </p>
   <div class="mt-7">
     <Button href="/look-inside/#sample-pack" class="justify-center px-6 py-[13px] text-[15px]">Get the PDF and Anki deck, free →</Button>
   </div>
