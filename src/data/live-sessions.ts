@@ -17,7 +17,7 @@ export interface LiveDay {
 
 /** The same session runs at both slots, every day of `liveDays` */
 export const liveSlots: LiveSlot[] = [
-  { label: 'Slot 1', start: '12:00', end: '13:00' },
+  { label: 'Slot 1', start: '11:00', end: '12:00' },
   { label: 'Slot 2', start: '17:00', end: '18:00' },
 ];
 
